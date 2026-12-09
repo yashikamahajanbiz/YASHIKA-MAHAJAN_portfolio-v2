@@ -11,7 +11,16 @@ const nextConfig = {
         source: "/classic-sub",
         destination: "/classic-sub/index.html",
         permanent: false
-      }
+      },
+      ...[
+        ["/zendesk", "/zendesk/index.html"],
+        ["/zendesk/network", "/zendesk/network/index.html"],
+        ["/l5", "/l5/index.html"],
+        ["/l5.ai", "/l5/index.html"],
+        ["/zendesk-ai-services-consultant", "/zendesk-ai-services-consultant/index.html"],
+        ["/ZendeskAIServiceConsultant", "/zendesk-ai-services-consultant/index.html"],
+        ["/deck", "/deck/index.html"]
+      ].map(([source, destination]) => ({ source, destination, permanent: false }))
     ];
   },
   async headers() {
