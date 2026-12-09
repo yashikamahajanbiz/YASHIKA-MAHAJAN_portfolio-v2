@@ -105,9 +105,20 @@ export default function DynamicHeader() {
             <p className="text-xs uppercase tracking-[0.25em] text-slate-300">Education</p>
             <p className="mt-2 text-sm font-semibold">B.Tech CSE</p>
           </div>
-          <div className="glass-panel tile-glow rounded-2xl px-4 py-3">
+          <div className="pointer-events-auto glass-panel tile-glow rounded-2xl px-4 py-3">
             <p className="text-xs uppercase tracking-[0.25em] text-slate-300">Work</p>
-            <p className="mt-2 text-sm font-semibold">L5.ai Consultant</p>
+            <a
+              href="/l5"
+              className="mt-2 inline-block text-sm font-semibold underline decoration-slate-400 underline-offset-4 hover:text-white hover:decoration-white"
+            >
+              L5.ai Consultant →
+            </a>
+            <p className="mt-2 flex flex-wrap justify-center gap-x-3 gap-y-1 text-xs text-slate-300">
+              <a href="/zendesk" className="underline underline-offset-2 hover:text-white">Zendesk</a>
+              <a href="/zendesk/network" className="underline underline-offset-2 hover:text-white">Network</a>
+              <a href="/zendesk-ai-services-consultant" className="underline underline-offset-2 hover:text-white">AI Services</a>
+              <a href="/deck" className="underline underline-offset-2 hover:text-white">Deck</a>
+            </p>
           </div>
           <div className="glass-panel tile-glow rounded-2xl px-4 py-3">
             <p className="text-xs uppercase tracking-[0.25em] text-slate-300">Founder</p>
